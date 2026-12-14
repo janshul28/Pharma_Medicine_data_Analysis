@@ -1,0 +1,30 @@
+# Environment & Credentials (NEVER commit secrets)
+.env
+config/database_config.json
+
+# Raw & large datasets (preserve locally, reproducible via scripts/download_dataset.py)
+data/raw/*.json
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.parquet
+data/synthetic/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+venv/
+.venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+*.tmp
